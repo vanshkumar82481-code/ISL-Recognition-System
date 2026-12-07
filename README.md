@@ -33,16 +33,6 @@ The project was developed through multiple stages:
 - **Domain:** Computer Vision
 - **AI-Assisted Development:** ChatGPT, Claude and Gemini
 
-*Additional libraries and frameworks will be listed after verifying the implementation.*
-
-## Project Structure
-
-The repository contains the project source code and related files. Refer to the folders and files for implementation details.
-
-## Installation and Usage
-
-Installation instructions and execution commands will be added after verifying the project dependencies and main application file.
-
 ## Project Status and Future Improvements
 
 - Complete the final backend implementation.
