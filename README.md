@@ -1,24 +1,56 @@
 # Indian Sign Language (ISL) Recognition System
 
-A real-time system that detects hand gestures from a camera and classifies them as Indian Sign Language signs, to help bridge the communication gap between people who use sign language and those who do not.
+A real-time Indian Sign Language (ISL) Recognition System that detects hand gestures through a camera and classifies them as signs. The project aims to help bridge the communication gap between people who use sign language and those who do not.
 
-> **Status:** Working prototype. The final version is still in progress.
+> **Project Status:** Working Prototype – Final version is still under development.
 
-## What it does
-- Captures hand gestures through a camera in real time
-- Uses image processing to detect and classify ISL gestures
-- Shows the recognized sign as output
+## Project Overview
 
-## Project drafts
+This project focuses on recognizing Indian Sign Language hand gestures using Python and computer vision techniques. It captures hand gestures through a camera, processes the input and displays the recognized sign.
+
+The main goal is to explore how computer vision and machine learning can support accessible communication.
+
+## Features
+
+- Real-time hand gesture capture using a camera.
+- Image processing for hand gesture detection.
+- Classification of supported ISL gestures.
+- Displays the recognized sign as output.
+
+## Project Development
+
+The project was developed through multiple stages:
+
 | Draft | Description |
 |---|---|
-| 1 | First prototype of the recognition system |
-| 2 | Improved version built as a mini project |
-| 3 | Backend (this repository), designed as the final version and still being completed |
+| Draft 1 | Initial prototype of the gesture recognition system. |
+| Draft 2 | Improved version developed as a mini project. |
+| Draft 3 | Backend implementation intended for the final version. Currently under development. |
 
-## Tech stack
-Python, Computer Vision
+## Technologies Used
+
+- **Programming Language:** Python
+- **Domain:** Computer Vision
+- **AI-Assisted Development:** ChatGPT, Claude and Gemini
+
+*Additional libraries and frameworks will be listed after verifying the implementation.*
+
+## Project Structure
+
+The repository contains the project source code and related files. Refer to the folders and files for implementation details.
+
+## Installation and Usage
+
+Installation instructions and execution commands will be added after verifying the project dependencies and main application file.
+
+## Project Status and Future Improvements
+
+- Complete the final backend implementation.
+- Improve gesture recognition accuracy.
+- Expand the number of supported ISL gestures.
+- Improve real-time recognition performance.
+- Integrate the completed components into a final system.
 
 ## Author
-**Harshith Yeerakar** – B.Tech CSE (AI & ML), KG Reddy College of Engineering and Technology
+**Vansh Kumar Chaudhary** – B.Tech CSE (AI & ML), KG Reddy College of Engineering and Technology
 Built using AI-assisted development (ChatGPT, Claude, Gemini).
